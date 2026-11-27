@@ -1,0 +1,8 @@
+check,value,expected,pass
+weak coupling: fitted area / (pi^2 g^2),0.9713781686201011,0.9 - 1.1,True
+strong coupling: oscillation frequency / g,0.9957107843137296,0.95 - 1.05,True
+defect density above 100 kHz (per GHz),14.664285714285716,15.00 +- 12%,True
+defect density above 250 kHz (per GHz),5.185714285714286,5.50 +- 12%,True
+defect density above 500 kHz (per GHz),0.8357142857142857,0.90 +- 20%,True
+noise at signal level 0.3-0.5,0.049663419118774456,0.0493 +- 5%,True
+noise at signal level 0.85-1.05,0.03549068167606368,0.0354 +- 5%,True

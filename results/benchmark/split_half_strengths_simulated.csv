@@ -1,0 +1,4 @@
+comparison,maps,pairs,pearson_r_log,spearman,median_ratio
+"1D-DRF area, half against half",simulated,1261,0.740841811840927,0.7056362989916342,1.0002373249583438
+"2D-CV rate, half against half",simulated,1178,0.9583534640755467,0.9610461912408385,1.0012700611420318
+"1D-DRF area against 2D-CV rate, different halves",simulated,999,0.44630846683816944,0.46484405447531696,0.2993955949528079

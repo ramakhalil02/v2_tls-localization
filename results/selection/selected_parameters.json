@@ -1,0 +1,7 @@
+{
+ "drf_k": 2.5,
+ "cv2d_window": 31,
+ "cv2d_floor_khz": 2.0,
+ "rule": "k: maximise the worst-case F1 over scenarios; floor: smallest floor with < 0.5 detections per defect-free development map",
+ "n_maps_per_scenario": 20
+}

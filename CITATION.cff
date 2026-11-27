@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper it accompanies."
+title: "tls-localization: detection and strength estimation of TLS defects in SWAP spectroscopy, with a synthetic benchmark"
+type: software
+version: 2.1.0
+license: MIT
+authors:
+  - family-names: Khalil
+    given-names: Rama
+  - family-names: Pathapati
+    given-names: Avinash
+  - family-names: Balatsky
+    given-names: Alexander V.
+preferred-citation:
+  type: article
+  title: "Automating detection of Two-Level Systems in Superconducting Qubits"
+  authors:
+    - {family-names: Khalil, given-names: Rama}
+    - {family-names: Kopas, given-names: Cameron J.}
+    - {family-names: Pathapati, given-names: Avinash}
+    - {family-names: Cochrane, given-names: Rory}
+    - {family-names: Wang, given-names: Xiqiao}
+    - {family-names: Taghinejad, given-names: Hossein}
+    - {family-names: Iaia, given-names: Vito}
+    - {family-names: Mutus, given-names: Josh}
+    - {family-names: Rosen, given-names: Yaniv J.}
+    - {family-names: Cole, given-names: Jared H.}
+    - {family-names: Pappas, given-names: David P.}
+    - {family-names: Balatsky, given-names: Alexander V.}
+  journal: "Physical Review Applied"
+  notes: "submitted"

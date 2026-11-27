@@ -1,0 +1,13 @@
+scenario,variant,defect_free_detections_per_map,share_of_maps_with_a_detection
+A,base_argmax,0.25,0.05
+A,base_mid,0.25,0.05
+A,mf_f0,0.1,0.1
+A,mf_f1,0.1,0.1
+A,mf_f1.5,0.0,0.0
+A,mf_f2,0.0,0.0
+B,base_argmax,0.2,0.05
+B,base_mid,0.2,0.05
+B,mf_f0,0.2,0.15
+B,mf_f1,0.15,0.1
+B,mf_f1.5,0.0,0.0
+B,mf_f2,0.0,0.0

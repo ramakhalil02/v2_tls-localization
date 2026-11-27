@@ -1,0 +1,26 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# run products
+results/cache/
+results/quick/
+results/example/
+data/example/
+data/raw/
+results/strong/sim_*.pkl
+results/explore/*.pkl
+
+# The manuscript is kept in a separate private folder while the paper is under review
+paper/
+
+# Derived from the experimental maps at the level of single qubits or detections (identifiers, devices, frequencies).
+# They stay local until Rigetti Computing approves their release; the aggregated tables are tracked.
+results/experiment/detection_classes.csv
+results/experiment/detections.csv
+results/experiment/maps.csv
+results/experiment/matched_pairs.csv
+results/strong/experiment_detections.csv
+results/strong/strong_per_map.csv

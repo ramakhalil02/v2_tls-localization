@@ -1,0 +1,32 @@
+{
+ "rho_threshold": 4.539489269670487,
+ "n_negatives_dev": 3716,
+ "dev": {
+  "false_positive_per_detection": 0.005382131324004306,
+  "false_positive_ge1MHz_per_detection": 0.003767491926803014,
+  "false_positive_ge05MHz_per_detection": 0.005382131324004306,
+  "n_negatives": 3716,
+  "n_pos_0.5-1": 64,
+  "tpr_0.5-1": 0.953125,
+  "median_ratio_0.5-1": 1.4024536182968546,
+  "within25_0.5-1": 0.39344262295081966,
+  "n_pos_1+": 70,
+  "tpr_1+": 1.0,
+  "median_ratio_1+": 1.016286098458671,
+  "within25_1+": 1.0
+ },
+ "held_out": {
+  "false_positive_per_detection": 0.009864364981504316,
+  "false_positive_ge1MHz_per_detection": 0.008631319358816275,
+  "false_positive_ge05MHz_per_detection": 0.009864364981504316,
+  "n_negatives": 4055,
+  "n_pos_0.5-1": 62,
+  "tpr_0.5-1": 0.8870967741935484,
+  "median_ratio_0.5-1": 1.419252127673111,
+  "within25_0.5-1": 0.2909090909090909,
+  "n_pos_1+": 78,
+  "tpr_1+": 0.9871794871794872,
+  "median_ratio_1+": 1.0164891123934545,
+  "within25_1+": 1.0
+ }
+}
